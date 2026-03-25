@@ -45,7 +45,7 @@
 **Package:** [`bs_ad_calendar` on pub.dev](https://pub.dev/packages/bs_ad_calendar)  
 **Repository:** [github.com/bibashpoudel7/bs_ad_calendar](https://github.com/bibashpoudel7/bs_ad_calendar)  
 **Test App:** [github.com/bibashpoudel7/calendar_test_app](https://github.com/bibashpoudel7/calendar_test_app)  
-**Author:** Bibash Poudel — Sr. Full Stack Developer ([pdlbibash77@gmail.com](mailto:pdlbibash77@gmail.com))
+**Author:** Bibash Poudel — Sr. Full Stack Engineer ([pdlbibash77@gmail.com](mailto:pdlbibash77@gmail.com))
 
 ---
 
